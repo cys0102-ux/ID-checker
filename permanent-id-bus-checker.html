@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>버스 탑승 확인 (사용자 / 도우미)</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Noto Sans KR',sans-serif;margin:0;padding:16px;background:#f6f8fb;color:#111}
+    .container{max-width:900px;margin:0 auto}
+    .card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(20,30,60,0.08);margin-bottom:12px}
+    h1{font-size:20px;margin:0 0 6px}
+    label{display:block;margin-top:8px}
+    input,button,select{font-size:15px;padding:8px;border-radius:8px;border:1px solid #d6dbe8}
+    .row{display:flex;gap:12px}
+    .col{flex:1}
+    .center{text-align:center}
+    #qrcode{margin:10px auto}
+    .small{font-size:13px;color:#555}
+    .success{color:green;font-weight:700}
+    .danger{color:#c00;font-weight:700}
+    .list{max-height:200px;overflow:auto;border:1px dashed #e3e7ee;padding:8px;border-radius:8px}
+    img.photo{max-width:120px;border-radius:8px;margin-top:8px}
+    pre{white-space:pre-wrap;background:#f0f3f8;padding:8px;border-radius:8px}
+  </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="https://unpkg.com/html5-qrcode@2.3.8/minified/html5-qrcode.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="card center">
+      <h1>버스 탑승 확인 앱 (데모)</h1>
+      <div class="small">앱을 열면 역할을 선택하세요. 같은 장치에서 사용자와 도우미를 번갈아 시험해볼 수 있습니다.</div>
+      <div style="margin-top:12px">
+        <select id="roleSelect">
+          <option value="">-- 역할 선택 --</option>
+          <option value="user">사용자 (학생)</option>
+          <option value="helper">도우미</option>
+          <option value="admin">관리자(등록 목록 보기)</option>
+        </select>
+        <button id="goBtn">선택</button>
+      </div>
+    </div>
+    <!-- 이하 생략 (전체 HTML 코드 포함) -->
+  </div>
+</body>
+</html>
